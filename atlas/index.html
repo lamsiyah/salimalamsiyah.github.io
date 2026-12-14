@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATLAS | Adaptive Tutoring and Learning via AI Scaffolding</title>
+<meta name="description" content="Learning by doing. ATLAS is developing an AI tutor to guide students through hands-on projects and help tutors plan activities and give timely feedback.">
+<meta name="theme-color" content="#153951">
+<link rel="canonical" href="https://lamsiyah.github.io/salimalamsiyah.github.io/atlas/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ATLAS | Learning by doing at the University of Luxembourg">
+<meta property="og:description" content="Learning by doing. ATLAS is developing an AI tutor to guide students through hands-on projects and help tutors plan activities and give timely feedback.">
+<meta property="og:url" content="https://lamsiyah.github.io/salimalamsiyah.github.io/atlas/">
+<meta property="og:image" content="https://lamsiyah.github.io/salimalamsiyah.github.io/atlas/ATLAS-emblem.png">
+<meta property="og:image:width" content="1650">
+<meta property="og:image:height" content="950">
+<meta property="og:image:alt" content="Atlas kneels beneath a gridded globe, framed by a ring of stars and orbital paths.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--ink:#1a2941;--deep:#153951;--paper:#fcf8ed;--teal:#006574;--hint:#edf6f5;--red:#d33722;--line:#c3d4d4;--body:#30465a;--serif:'Iowan Old Style','Palatino Linotype','Book Antiqua',Georgia,serif;--sans:'Helvetica Neue',Arial,sans-serif}
+*,*::after,*::before{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;color:var(--ink);background:white;font:400 18px/1.58 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,dl,dd,figure{margin:0}
+button,a{-webkit-tap-highlight-color:transparent}
+button{color:inherit;font:inherit;cursor:pointer}
+a{color:var(--teal);text-decoration:underline;text-underline-offset:.24em;text-decoration-thickness:1px}
+a:hover{color:var(--red)}
+:focus-visible{outline:3px solid #e65334;outline-offset:6px}
+::selection{background:#ffdfab;color:#19283b}
+.skip{position:absolute;background:white;left:8px;top:-200px;z-index:3;padding:10px}
+.skip:focus{top:8px}
+.wrap{width:min(86%,1192px);margin-inline:auto}
+.flex{display:flex;align-items:center}
+.mast{min-height:88px;justify-content:space-between;gap:40px}
+.brand{gap:20px}
+.brand img{width:63px;height:auto;display:block}
+.brand .dept{border-left:1px solid var(--line);padding-left:20px;max-width:235px;text-wrap:balance;font-size:15px;font-weight:600;line-height:1.32}
+.brand a,nav a{color:var(--ink);text-decoration:none}
+nav{display:flex;gap:clamp(17px,3vw,46px);font-size:15px;font-weight:500;line-height:1.36;align-items:center}
+nav a:hover,.brand a:hover{color:var(--teal);text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:7px}
+.hero{background:var(--paper);border-top:1px solid #d6e0df;display:grid;grid-template-columns:49fr 51fr}
+.hero-copy{padding:clamp(48px,4.7vw,80px) clamp(36px,4vw,85px) clamp(48px,5.1vw,82px) max(7vw,calc((100vw - 1192px) / 2));align-self:center}
+.eyebrow,dt{font-size:12px;font-weight:650;line-height:1.4;letter-spacing:.135em;text-transform:uppercase;color:var(--teal)}
+.eyebrow{display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:32px;height:2px;background:var(--red);flex:none}
+.hero .eyebrow{color:var(--ink)}
+h1{font:400 clamp(84px,8.48vw,136px)/.93 'Times New Roman',serif;letter-spacing:.012em;margin:.22em 0 .19em -.033em}
+.long-title{font:500 clamp(26px,2.1vw,37px)/1.16 var(--sans);letter-spacing:-.036em;text-wrap:balance}
+.lead{margin-top:33px;color:var(--teal);font:italic 400 clamp(22px,1.79vw,30px)/1.29 var(--serif);text-wrap:balance}
+.blurb{color:var(--body);font-size:clamp(17px,1.29vw,21px);line-height:1.52;margin-top:10px;max-width:49ch;text-wrap:pretty}
+.plate{position:relative;min-width:0;overflow:hidden;background:#ebf4f2}
+.plate img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.facts{background:var(--deep);color:white}
+.facts dl{display:grid;grid-template-columns:1.1fr 1fr 1.22fr;padding:36px 0 38px;gap:26px}
+.facts dl>div{padding:3px clamp(4px,2vw,24px) 2px 0}
+.facts dl>div+div{padding-left:clamp(26px,3.8vw,60px);border-left:1px solid #63808f}
+.facts dt{color:#92d8d8;font-size:11.5px;margin-bottom:8px}
+.facts dd{font:400 clamp(21px,1.72vw,27px)/1.27 var(--serif);text-wrap:balance}
+.facts dd a{color:inherit;text-decoration:none}
+.facts dd a:hover{text-decoration:underline}
+section.wrap{padding-block:clamp(68px,7vw,115px)}
+h2{font:400 clamp(40px,4.2vw,68px)/1.11 var(--serif);letter-spacing:-.038em;text-wrap:balance}
+p.eyebrow+h2{margin-top:24px}
+.approach{display:grid;grid-template-columns: .94fr 1.06fr;gap:6%;align-items:center}
+.approach h2{margin-bottom:20px;letter-spacing:-.03em;font-size:clamp(43px,4.35vw,71px)}
+.approach h2 em{font-weight:400;color:var(--teal);white-space:nowrap}
+.brief,.questions,.scene p{font-size:clamp(17px,1.3vw,20px);color:var(--body);text-wrap:pretty}
+.questions{margin-top:24px}
+.example{background:var(--hint);border-top:2px solid var(--teal);padding-inline:clamp(21px,2.7vw,44px)}
+.phases:not([hidden]){display:flex;border-bottom:1px solid #a6c4c6}
+.phases button{flex:1;background:none;color:var(--teal);border:0;border-bottom:3px solid transparent;margin-bottom:-1px;padding:20px 2px 17px;line-height:1.35;font-size:17px;font-weight:550}
+.phases button[aria-selected="true"]{color:var(--ink);border-color:var(--red)}
+.phases button:hover{background:#e2eeed}
+.phases button:focus-visible,.scene:focus-visible{outline-offset:1px}
+.scene{padding-block:clamp(26px,2.4vw,36px) clamp(33px,3vw,50px)}
+.scene h3{margin-bottom:14px;font:400 clamp(27px,2.2vw,36px)/1.2 var(--serif);letter-spacing:-.02em;text-wrap:pretty}
+.scene p{font-size:clamp(17px,1.27vw,19px)}
+.phases[hidden]~.scene+.scene{padding-top:0}
+.research{display:grid;grid-template-columns:37% 1fr;gap:9%;border-top:1px solid var(--line)}
+.text p{font-size:clamp(17px,1.3vw,20px);color:var(--body);text-wrap:pretty}
+.text h3{margin:34px 0 9px;font-size:21px;line-height:1.3;font-weight:600;letter-spacing:-.016em}
+.text h3:first-child{margin-top:0}
+.research .aside{border-left:2px solid var(--red);margin-top:42px;padding-left:22px;font-size:16px;line-height:1.66}
+.aside span{color:var(--body);display:block;margin-bottom:7px;font-size:14px}
+.aside a{display:block;text-wrap:balance;width:fit-content}
+.team-bg{background:#f2f6f5}
+.team-title{display:flex;justify-content:space-between;gap:34px;align-items:end;margin-bottom:45px}
+.team-title p:last-child{font-size:16px;color:var(--body);text-wrap:balance}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:0 7%;margin:0;padding:0;list-style:none}
+.person{display:grid;grid-template-columns:66px 1fr;align-items:center;gap:24px;min-height:136px;padding-block:24px;border-top:1px solid #bdcecf}
+.monogram{border-radius:50%;outline:1px solid #74a3a6;outline-offset:-5px;display:grid;place-items:center;aspect-ratio:1;background:#e1eeee;color:var(--deep);font:400 21px/1 var(--serif)}
+.guest .monogram{background:var(--paper);outline-color:#cc8d68}
+.person h3{font-size:clamp(20px,1.5vw,25px);letter-spacing:-.019em;line-height:1.28;margin-bottom:5px;font-weight:550}
+.person a{color:var(--ink);text-decoration:none}
+.uri{display:inline-block;font:400 .75em/1 var(--sans);margin-left:.22em;color:var(--teal);vertical-align:.12em}
+.person a:hover{color:var(--teal);text-decoration:underline}
+.person p,.person small{display:block;color:var(--body);font-size:16px;line-height:1.5}
+.person small{color:var(--teal)}
+footer{background:var(--deep);color:white;padding-block:clamp(50px,5.2vw,86px) 33px}
+footer .wrap>div{display:grid;grid-template-columns:46% 1fr;gap:4%}
+footer h2{font:400 clamp(30px,2.8vw,44px)/1.15 var(--serif);margin-bottom:10px}
+footer a,footer a:visited{color:white}
+footer a:hover{color:#99dedc}
+footer p{font-size:16px;line-height:1.65;color:#e3efee;text-wrap:pretty;max-width:62ch}
+footer .address{font-size:19px}
+footer .wrap>div:last-child{display:flex;justify-content:space-between;border-top:1px solid #5b7788;padding-top:22px;margin-top:56px;gap:24px;align-items:baseline;color:#c6d9db;font-size:14px}
+footer .up{white-space:nowrap;text-decoration:none}
+@media(min-width:1900px){
+.hero{max-width:1940px;margin:auto}.hero-copy{padding-left:210px}
+}
+@media(max-width:1090px){
+.wrap{width:89%}.hero-copy{padding-inline:5.5vw 3.8vw}.hero{grid-template-columns:51fr 49fr}
+.facts dl{gap:20px}.facts dl>div+div{padding-left:25px}.facts dl>div{padding-right:0}
+.people{column-gap:4%}.person{gap:16px;grid-template-columns:58px 1fr}
+.person p,.person small{font-size:15px}
+}
+@media(max-width:840px){
+.wrap{width:88%}.mast{gap:20px;min-height:80px}.brand{gap:12px}.brand img{width:55px}.brand .dept{font-size:14px;max-width:180px;padding-left:14px}nav{gap:18px;font-size:14px}
+.hero{display:block}.hero-copy{padding:50px 6% 40px}.long-title{font-size:29px;max-width:26ch}.lead{margin-top:26px;font-size:24px}.blurb{max-width:55ch}
+.plate{aspect-ratio:825/440}.facts dl{grid-template-columns:1fr 1fr;gap:22px 10px;padding-block:26px}
+.facts dl>div+div{border:0;padding-left:0}.facts dl>div:last-child{grid-column:span 2}
+.facts dd{font-size:21px}.facts dt{font-size:11px;margin-bottom:5px}
+.approach,.research{display:block}.approach h2{margin-top:20px}.example{margin-top:32px}
+.research .aside{margin-block:28px 42px}.research h2{max-width:19ch}
+.team-title{display:block;margin-bottom:26px}.team-title p:last-child{margin-top:12px;font-size:15px}
+.person{grid-template-columns:54px 1fr;gap:16px}.monogram{font-size:18px}
+footer .wrap>div{grid-template-columns:1fr;gap:30px}
+}
+@media(max-width:660px){
+.mast{display:block;padding-block:14px 0}.brand{gap:12px}.brand img{width:49px}.brand .dept{font-size:14px;font-weight:550;max-width:218px}
+nav{padding:14px 0 15px;justify-content:space-between;gap:8px;font-size:14px}
+.hero-copy{padding-block:40px 32px}.eyebrow{font-size:11px;gap:12px}.eyebrow::before{width:26px}
+h1{font-size:clamp(68px,20vw,93px);margin:.23em 0 .22em -.025em}.long-title{font-size:clamp(23px,5.8vw,28px)}
+.lead{font-size:22px}.blurb{font-size:16px;line-height:1.52}
+.plate{aspect-ratio:1.45}.facts dl{grid-template-columns:1.18fr 1fr;gap:22px 12px}.facts dd{font-size:19px}
+section.wrap{padding-block:54px}.approach h2{font-size:clamp(35px,10.5vw,49px)}
+h2{font-size:38px}.text h3{font-size:20px}.people{display:block}.person{min-height:0;padding-block:21px}
+footer .wrap>div:last-child{margin-top:38px;font-size:13px;gap:12px}
+}
+@media(max-width:460px){
+.facts dl{display:block}.facts dl>div+div{margin-top:17px}
+}
+.facts time{white-space:nowrap}.facts dl{grid-template-columns:1fr 2.08fr 1.05fr;gap:22px;padding-block:32px}
+.facts dl>div{padding-right:0}
+.facts dl>div+div{padding-left:clamp(20px,2.4vw,36px)}
+.facts .leaders dd{display:grid;grid-template-columns:1fr 1.07fr;gap:22px;text-wrap:pretty}
+.leaders small{display:block;color:#e4efee;font:400 14px/1.35 var(--sans);margin-top:5px;text-wrap:balance}
+.facts dd{font-size:clamp(20px,1.66vw,25px)}
+@media(min-width:841px) and (max-width:1000px){
+.facts dl{grid-template-columns:1fr 1.95fr 1fr;gap:16px}.facts dl>div+div{padding-left:16px}.facts .leaders dd{gap:13px}.facts dd{font-size:18px}.leaders small{font-size:13px}
+.approach{gap:4%}
+}
+@media(max-width:840px){
+.facts dl{display:grid;grid-template-columns:1fr 1.07fr;gap:23px 20px;padding-block:28px}
+.facts dl>div+div{padding-left:0}.facts dl>.leaders{order:1;grid-column:1 / -1;border-top:1px solid #5b7788;padding-top:22px}
+.facts dl>div:last-child{grid-column:auto}.facts .leaders dd{gap:20px}
+}
+@media(max-width:545px){
+.facts time{white-space:normal}.facts dl{gap:20px 15px}.facts .leaders dd{gap:15px}.facts dd{font-size:18px}.leaders small{font-size:13px}
+.facts dl>div+div{margin-top:0}.facts dl>.leaders{padding-top:18px}
+.approach h2{font-size:clamp(32px,9.3vw,46px)}
+.phases button{font-size:15px;padding-block:16px 13px}.scene{padding-block:24px 29px}.scene h3{font-size:25px}
+.scene p,.brief,.questions{font-size:16px}
+}
+@media(max-width:380px){
+.facts time{white-space:nowrap}.facts dl{display:block}.facts dl>div+div{margin-top:18px}.facts .leaders dd{display:block}.leaders dd div+div{margin-top:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{font-size:11pt}nav,.up,.skip{display:none}.mast{min-height:65px}.hero-copy{padding:30px 26px}.hero{display:grid}.plate{aspect-ratio:auto}section.wrap{padding-block:28px}.phases:not([hidden]){display:none}.scene[hidden]{display:block}.scene{padding-block:14px}.hero,.facts,.scene,.person,.text p,footer,h2{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap flex mast">
+ <div class="brand"><a class="brand flex" href="https://www.uni.lu/en/"><img src="unilu.png" width="297" height="252" alt=""><span class="dept">University of Luxembourg</span></a></div>
+ <nav aria-label="On this page"><a href="#project">Approach</a><a href="#research">Research</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+ <div class="hero">
+  <div class="hero-copy">
+   <p class="eyebrow">Research project</p>
+   <h1>ATLAS</h1>
+   <p class="long-title">Adaptive Tutoring and Learning <span style="white-space:nowrap">via AI Scaffolding</span></p>
+   <p class="lead">Learning by doing</p>
+   <p class="blurb">ATLAS is developing an AI tutor to guide students through hands-on projects and help tutors plan activities and give timely feedback.</p>
+  </div>
+  <figure class="plate"><img alt="Atlas kneels beneath a gridded globe, framed by a ring of stars and orbital paths." width="1650" height="950" src="ATLAS-emblem.png"></figure>
+ </div>
+ <section class="facts" aria-label="The project at a glance"><dl class="wrap">
+  <div><dt>Project period</dt><dd><time datetime="2026-10">October 2026</time> to <time datetime="2028-09">September 2028</time></dd></div>
+  <div class="leaders"><dt>Project leadership</dt><dd><div><a href="#team">Leon van der Torre</a><small>Principal investigator</small></div><div><a href="#team">Salima Lamsiyah</a><small>Project manager and scientific coordinator</small></div></dd></div>
+  <div><dt>Funding</dt><dd>Education Innovation Fund (EIF)</dd></div>
+ </dl></section>
+ <section class="wrap approach" id="project" aria-labelledby="approach-title">
+  <div>
+   <p class="eyebrow">Teaching approach</p>
+   <h2 id="approach-title">When should an AI tutor <em>step back?</em></h2>
+   <p class="brief">A worked example can help a student get started. Later, a hint may be enough. Educators call this kind of temporary support scaffolding. The aim is for students to make and explain decisions on their own.</p>
+  </div>
+  <div class="example">
+   <div class="phases" role="tablist" aria-label="An example of learning through a project" hidden>
+    <button type="button" id="explore" role="tab" aria-controls="exploring" aria-selected="true">Explore</button>
+    <button type="button" id="build" role="tab" aria-controls="building" aria-selected="false" tabindex="-1">Build</button>
+    <button type="button" id="reflect" role="tab" aria-controls="reflecting" aria-selected="false" tabindex="-1">Reflect</button>
+   </div>
+   <div class="scene" id="exploring">
+    <h3>Turning an interest into a project</h3>
+    <p>A student brings an idea to a tutor. Together they decide what the student wants to learn and how they could tell whether the idea works.</p>
+   </div>
+   <div class="scene" id="building">
+    <h3>Learning from a surprise</h3>
+    <p>A first attempt produces an unexpected result. The student compares approaches with a peer and tests a suggestion from the AI tutor before deciding what to change.</p>
+   </div>
+   <div class="scene" id="reflecting">
+    <h3>Taking an idea further</h3>
+    <p>The student explains which feedback changed their thinking and why. Their tutor invites them to try the same idea in a new situation with less guidance.</p>
+   </div>
+  </div>
+ </section>
+ <section class="wrap research" id="research" aria-labelledby="research-title">
+  <div>
+   <p class="eyebrow">Research</p>
+   <h2 id="research-title">What we want to find out</h2>
+   <p class="questions">What kinds of feedback help students rethink an idea? Can students apply what they have learnt to a new problem on their own?</p>
+   <div class="aside"><span>Participating research groups</span><a href="https://www.uni.lu/fstm-en/research-groups/individual-and-collective-reasoning/">Individual and Collective Reasoning</a><a href="https://www.uni.lu/fstm-en/research-groups/knowledge-discovery-and-mining/">Knowledge Discovery and Mining</a></div>
+  </div>
+  <div class="text">
+   <h3>For students</h3>
+   <p>ATLAS explores how an AI tutor can help students test ideas as they build projects of their own. Students compare approaches with peers, check AI suggestions against evidence and explain why they revised their work.</p>
+   <h3>For tutors</h3>
+   <p>The team is designing ATLAS to help tutors turn learning goals into projects, recognise where students are struggling and offer feedback while there is still time to revise.</p>
+   <h3>How ATLAS began</h3>
+   <p>Salima Lamsiyah developed the ATLAS research project at the University of Luxembourg and leads the design and evaluation of its teaching approach. Her students Anthony Stassart and Hedi Tebourbi built the first prototype and continue to develop it.</p>
+  </div>
+ </section>
+ <div class="team-bg">
+  <section class="wrap" id="team" aria-labelledby="team-title">
+   <div class="team-title"><h2 id="team-title">Project team</h2><p>Hosted by the <a href="https://www.uni.lu/fstm-en/research-departments/department-of-computer-science/">Department of Computer Science</a></p></div>
+   <ul class="people"><li class="person"><span class="monogram" aria-hidden="true">LT</span><div><h3><a href="https://icr.uni.lu/leonvandertorre/">Leon van der Torre<span class="uri" aria-hidden="true">↗</span></a></h3><p>Principal investigator</p></div></li>
+<li class="person"><span class="monogram" aria-hidden="true">SL</span><div><h3><a href="https://www.uni.lu/fstm-en/people/salima-lamsiyah/">Salima Lamsiyah<span class="uri" aria-hidden="true">↗</span></a></h3><p>Project manager and scientific coordinator</p></div></li>
+<li class="person"><span class="monogram" aria-hidden="true">AS</span><div><h3>Anthony Stassart</h3><p>Student researcher and developer</p></div></li>
+<li class="person"><span class="monogram" aria-hidden="true">HT</span><div><h3>Hedi Tebourbi</h3><p>Student researcher and developer</p></div></li>
+<li class="person"><span class="monogram" aria-hidden="true">CS</span><div><h3><a href="https://www.uni.lu/fstm-en/people/christoph-schommer/">Christoph Schommer<span class="uri" aria-hidden="true">↗</span></a></h3><p>Internal expert in AI for education</p></div></li>
+<li class="person guest"><span class="monogram" aria-hidden="true">RM</span><div><h3><a href="https://www.lancaster.ac.uk/sci-tech/about-us/people/ruslan-mitkov">Ruslan Mitkov<span class="uri" aria-hidden="true">↗</span></a></h3><p>External expert</p><small>Lancaster University</small></div></li></ul>
+  </section>
+ </div>
+</main>
+<footer id="contact"><div class="wrap">
+ <div>
+  <div><h2>Project contact</h2><p class="address">Dr Salima Lamsiyah<br><a href="mailto:salima.lamsiyah@uni.lu">salima.lamsiyah@uni.lu</a></p></div>
+  <div><p>ATLAS receives support from the Education Innovation Fund (EIF) of the Institute for Innovative Teaching and Learning (I²TL) at the University of Luxembourg.</p></div>
+ </div>
+ <div><span>Faculty of Science, Technology and Medicine · University of Luxembourg</span><a class="up" href="#top">Back to top ↑</a></div>
+</div></footer>
+<script>
+(() => {
+  const tabs = Array.from(document.querySelectorAll('.phases button'));
+  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+  const select = (index, focus) => {
+    tabs.forEach((tab, i) => {
+      tab.setAttribute('aria-selected', String(i === index));
+      tab.tabIndex = i === index ? 0 : -1;
+      panels[i].hidden = i !== index;
+    });
+    if (focus) tabs[index].focus();
+  };
+  tabs.forEach((tab, i) => {
+    panels[i].setAttribute('role', 'tabpanel');
+    panels[i].setAttribute('aria-labelledby', tab.id);
+    panels[i].tabIndex = 0;
+    tab.addEventListener('click', () => select(i, false));
+    tab.addEventListener('keydown', event => {
+      const at = {ArrowLeft: (i + tabs.length - 1) % tabs.length, ArrowRight: (i + 1) % tabs.length, Home: 0, End: tabs.length - 1}[event.key];
+      if (typeof at === 'number') {
+        event.preventDefault();
+        select(at, true);
+      }
+    });
+  });
+  select(0, false);
+  document.querySelector('.phases').hidden = false;
+})();
+</script>
+</body></html>
